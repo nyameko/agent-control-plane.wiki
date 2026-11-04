@@ -10,7 +10,7 @@ Create a project for a research objective and a separate conversation for a subp
 
 Create/open an authorised project; create a conversation; send a turn; check the returned task/run status and resulting canonical messages. Persist exact run IDs, source references, notebook links and experimental assumptions in messages. If a response reports code execution, inspect the actual task/run/provenance; textual claims are not computation evidence.
 
-A browser refresh, notebook restart or approved worker restart must not cause canonical transcript loss. Conversation IDs stay stable, and user A cannot retrieve user B's UUID even if guessed. If missing, see [Troubleshooting](Troubleshooting.md) rather than creating a shadow account.
+A browser refresh, notebook restart or approved worker restart must not cause canonical transcript loss. Conversation IDs stay stable, and user A cannot retrieve user B's UUID even if guessed. If missing, see [Troubleshooting](https://github.com/nyameko/agent-control-plane/wiki/Troubleshooting) rather than creating a shadow account.
 
 ## Memory lifecycle
 

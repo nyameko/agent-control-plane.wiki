@@ -4,4 +4,4 @@ Find an [issue](https://github.com/nyameko/agent-control-plane/issues) or [PR](h
 
 A useful PR includes its ADR/contract change, migration compatibility, tests for wrong-user access, RLS and idempotency, worker retry/cancellation tests, explicit approval boundaries and documentation. Security vulnerabilities need private reporting. Do not add a new harness abstraction solely to rename existing frameworks.
 
-Read [Developer guide](Developer-guide.md), [release runbook](Operator-runbook.md) and [wiki editorial/publishing policy](https://github.com/nyameko/agent-control-plane/blob/main/docs/WIKI_PUBLISHING.md).
+Read [Developer guide](https://github.com/nyameko/agent-control-plane/wiki/Developer-guide), [release runbook](https://github.com/nyameko/agent-control-plane/wiki/Operator-runbook) and [wiki editorial/publishing policy](https://github.com/nyameko/agent-control-plane/blob/main/docs/WIKI_PUBLISHING.md).
